@@ -63,7 +63,7 @@ team-05
     Java : 11
     Dependencies : Spring Web, lombok, JDBC API, MySQL Driver, Thymeleaf
     IDE : IntelliJ 2022.3.2
-    Database : MySQL 8.1
+    Database : MySQL 8.0
     ```
 
     </details>
