@@ -5,7 +5,7 @@
 [Git](https://github.com/junseokseo9306/todo-list/wiki/Git)
 
 ## 📋 프로젝트 구성 문서
-[DB Schema]() <br>
+[DB Schema](https://github.com/junseokseo9306/todo-list/wiki/DB-Schema) <br>
 [properties 파일 DB관련 설정]()
 
 ## ✏️ 일일 회의록
