@@ -6,7 +6,7 @@
 
 ## 📋 프로젝트 구성 문서
 [DB Schema](https://github.com/junseokseo9306/todo-list/wiki/DB-Schema) <br>
-[DB 접속 정보 관리](https://github.com/junseokseo9306/todo-list/wiki/properties-%ED%8C%8C%EC%9D%BC-DB%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95) <br>
+[DB 접속 정보 관리](https://github.com/junseokseo9306/todo-list/wiki/DB-%EC%A0%91%EC%86%8D-%EC%A0%95%EB%B3%B4-%EA%B4%80%EB%A6%AC) <br>
 [배포 과정](https://github.com/junseokseo9306/todo-list/wiki/%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95)
 
 ## ✏️ 일일 회의록
