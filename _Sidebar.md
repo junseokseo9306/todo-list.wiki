@@ -1,4 +1,4 @@
-## 📚 OverView
+## 📚 Index
 [OverView](https://github.com/junseokseo9306/todo-list/wiki)
 
 ## 🤝 협업 방식
