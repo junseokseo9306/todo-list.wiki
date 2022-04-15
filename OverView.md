@@ -68,11 +68,3 @@ team-05
 
     </details>
 
-
-
----
-
-
-### 회의록
-
-- [회의록 및 프로젝트 진행현황](https://humdrum-lark-fa5.notion.site/0b199e8111614199aaa53e3e3b2a2797)
