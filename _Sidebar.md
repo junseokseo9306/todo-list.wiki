@@ -2,7 +2,7 @@
 [OverView](https://github.com/junseokseo9306/todo-list/wiki)
 
 ## 🤝 협업 방식
-[Git]()
+[Git](https://github.com/junseokseo9306/todo-list/wiki/Git)
 
 ## 📋 프로젝트 구성 문서
 [DB Schema]() <br>
