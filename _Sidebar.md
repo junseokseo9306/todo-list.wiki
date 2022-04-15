@@ -6,8 +6,8 @@
 
 ## 📋 프로젝트 구성 문서
 [DB Schema](https://github.com/junseokseo9306/todo-list/wiki/DB-Schema) <br>
-[DB 접속 정보 관리](https://github.com/junseokseo9306/todo-list/wiki/properties-%ED%8C%8C%EC%9D%BC-DB%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95)
-[배포 과정](https://humdrum-lark-fa5.notion.site/EC2-133c229e97694637a075101db1845e33)
+[DB 접속 정보 관리](https://github.com/junseokseo9306/todo-list/wiki/properties-%ED%8C%8C%EC%9D%BC-DB%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95) <br>
+[배포 과정]()
 
 ## ✏️ 일일 회의록
 [22.04.15](https://github.com/junseokseo9306/todo-list/wiki/22.04.15) <br>
