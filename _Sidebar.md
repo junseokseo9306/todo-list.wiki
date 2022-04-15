@@ -1,5 +1,5 @@
 ## 📚 Home
-[OverView](https://github.com/junseokseo9306/todo-list/wiki)
+[OverView](https://github.com/junseokseo9306/todo-list/wiki/OverView)
 
 ## 🤝 협업 방식
 [Git](https://github.com/junseokseo9306/todo-list/wiki/Git)
